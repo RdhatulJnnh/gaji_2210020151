@@ -11,7 +11,7 @@
     <div class="col-12">
         <div class="card">
             <div class="card-header">
-                <h2 class="card-title"><strong>Table Data Pengguna</strong></h2>
+                <h2 class="card-title"><strong>Tabel Data Pengguna</strong></h2>
                 <a href="{{ route('pengguna.create') }}" class="btn btn-primary btn-md float-right"> Tambah Pengguna</a>
             </div>
             <div class="card-body">
